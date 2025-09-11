@@ -5,10 +5,10 @@
 - 💻 Entusiasta de tecnologia, sempre em busca de novos conhecimentos e desafios.
 
 ### 💻 Linguagens
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,php,mysql)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,php,mysql,java)](https://skillicons.dev)
 
 ### 🚀 Frameworks e bibliotecas
-[![My Skills](https://skillicons.dev/icons?i=laravel,tailwind,bootstrap)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=laravel,spring,tailwind,bootstrap)](https://skillicons.dev)
 
 ### 🛠️ Ferramentas e programas
 [![My Skills](https://skillicons.dev/icons?i=git,github,figma,vscode,ps)](https://skillicons.dev)
