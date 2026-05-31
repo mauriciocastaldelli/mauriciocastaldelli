@@ -1,6 +1,6 @@
 # Olá 👋
 
-- 😄 Meu nome é Mauricio, tenho 22 anos...
+- 😄 Meu nome é Mauricio
 - 🎓 Sou formado em Análise e Desenvolvimento de Sistemas
 - 💻 Entusiasta de tecnologia, sempre em busca de novos conhecimentos e desafios.
 
