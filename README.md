@@ -8,10 +8,10 @@
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,php,mysql,java)](https://skillicons.dev)
 
 ### 🚀 Frameworks e bibliotecas
-[![My Skills](https://skillicons.dev/icons?i=laravel,react,tailwind,bootstrap)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=laravel,tailwind,bootstrap)](https://skillicons.dev)
 
 ### 🛠️ Ferramentas e programas
-[![My Skills](https://skillicons.dev/icons?i=git,github,figma,vscode,ps)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=git,github,vscode)](https://skillicons.dev)
 
 ## Entre em contato
 
